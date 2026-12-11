@@ -285,9 +285,6 @@ The interface is Bengali-first and uses a pale sage page background, light borde
 
 Prices and market information depend on the configured upstream API. When usable API data cannot be obtained, the application can display local illustrative fallback data. Fallback values are for demonstration and interface availability only; neither fallback nor upstream data is represented as guaranteed real-time, official, or independently verified market pricing.
 
-## Assignment Submission
-
-- **Project:** বাজার দর (BazarDor)
 - **GitHub repository:** [https://github.com/Swaban-Rahman/Bazar_Dor](https://github.com/Swaban-Rahman/Bazar_Dor)
 - **Live website:** [https://bazardor-six-wheat.vercel.app/](https://bazardor-six-wheat.vercel.app/)
 
